@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.add-item input {
+    padding: 10px;
+    margin: 5px;
+}
+
+.add-item button {
+    padding: 10px 20px;
+    background: #2196f3;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
